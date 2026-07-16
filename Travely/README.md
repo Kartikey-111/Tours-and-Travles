@@ -27,6 +27,27 @@ A web application designed to streamline operations between **Travelers**, **Sta
 
 ---
 
+## 🖼️ Screenshots
+
+<details>
+<summary><b>View Application Screenshots (Click to expand)</b></summary>
+
+| Home Page | Sign Up |
+| :---: | :---: |
+| ![Home](screenshots/home.png) | ![Sign Up](screenshots/signup.png) |
+
+| Vehicle Rental | Train Booking |
+| :---: | :---: |
+| ![Vehicle Rental](screenshots/vehiclerental.png) | ![Train Booking](screenshots/trainbooking.png) |
+
+| Contact Us |
+| :---: |
+| ![Contact Us](screenshots/contactus.png) |
+
+</details>
+
+---
+
 ## 🛠️ Technology Stack
 
 | Layer | Technologies Used |
